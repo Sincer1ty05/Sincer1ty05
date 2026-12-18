@@ -9,11 +9,6 @@
 <img src="https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"> 
 <img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
 
-<a href="mailto:owends0421@gmail.com">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&width=435&lines=Contact+Me+:+owends0421@gmail.com
-" alt="Contact" />
-</a>
-
 ### 📫 Contact Me
 * **Email** : [owends0421@gmail.com](mailto:owends0421@gmail.com)
 
